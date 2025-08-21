@@ -2,50 +2,72 @@
 <html lang="zh-cn">
 <head>
     <meta charset="UTF-8">
-    <title>简单页面</title>
+    <title>极简美观页面</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
             margin: 0;
             padding: 0;
         }
         .container {
-            max-width: 600px;
-            margin: 60px auto;
+            max-width: 420px;
+            margin: 80px auto;
             background: #fff;
-            padding: 32px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 36px 32px 28px 32px;
+            border-radius: 14px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+            text-align: center;
         }
         h1 {
-            color: #333;
-            margin-bottom: 16px;
+            color: #2d3a4b;
+            margin-bottom: 18px;
+            font-size: 2.1em;
+            letter-spacing: 1px;
         }
         p {
-            color: #666;
-            font-size: 18px;
+            color: #4b5a6b;
+            font-size: 1.15em;
+            margin-bottom: 30px;
         }
         button {
-            margin-top: 24px;
-            padding: 10px 24px;
-            font-size: 16px;
-            background: #0078d4;
+            padding: 12px 36px;
+            font-size: 1em;
+            background: linear-gradient(90deg, #0078d4 0%, #00c6fb 100%);
             color: #fff;
             border: none;
-            border-radius: 4px;
+            border-radius: 6px;
             cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,120,212,0.10);
+            transition: background 0.2s, transform 0.2s;
         }
         button:hover {
-            background: #005fa3;
+            background: linear-gradient(90deg, #005fa3 0%, #009ec3 100%);
+            transform: translateY(-2px) scale(1.03);
+        }
+        .footer {
+            margin-top: 36px;
+            color: #a0aab8;
+            font-size: 0.95em;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>欢迎来到我的哈哈哈简单页面</h1>
-        <p>这是一个由 GitHub Copilot 生成的简单 HTML 页面示例。</p>
-        <button onclick="alert('你好，世界！')">点击我</button>
+        <h1>欢迎来到极简美观页面</h1>
+        <p>本页面由 <b>GitHub Copilot</b> 智能生成，采用现代设计风格，适合快速展示和自定义。</p>
+        <button onclick="showMessage()">点我试试</button>
+        <div class="footer">© 2025 极简页面演示</div>
     </div>
+    <script>
+        function showMessage() {
+            const messages = [
+                "你好，世界！",
+                "祝你今天愉快！",
+                "欢迎体验极简页面！",
+                "由 GitHub Copilot 生成 :)"
+            ];
+            alert(messages[Math.floor(Math.random() * messages.length)]);
+        }
+    </script>
 </body>
-</html>
